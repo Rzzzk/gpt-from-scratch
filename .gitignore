@@ -5,12 +5,20 @@ build/
 dist/
 wheels/
 *.egg-info
+*.pyc
+*.pyo
 
 # Virtual environments
 .venv
+# Virtual Environment (created by uv)
+.venv/
 
 # Data
 data
-data/*
+data/
 data/raw/*
 data/processed/*
+*.txt
+
+# Model Weights and Training Logs
+experiments/
